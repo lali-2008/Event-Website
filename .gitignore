@@ -1,0 +1,40 @@
+# Ignore everything by default
+*
+
+# Allow this file
+!.gitignore
+
+# Allow custom themes
+!wp-content/themes/
+wp-content/themes/*
+
+# Keep only your custom theme (replace 'my-theme' with your theme folder name)
+!wp-content/themes/**
+
+# Allow custom plugins
+!wp-content/plugins/
+wp-content/plugins/*
+
+# Keep only your custom plugin(s) (replace 'my-plugin' with your plugin folder name)
+!wp-content/plugins/**
+
+# Ignore uploads
+wp-content/uploads/
+
+# Ignore sensitive files
+wp-config.php
+*.sql
+*.tar
+*.zip
+*.gz
+
+# Ignore cache and backups
+wp-content/cache/
+wp-content/backups/
+wp-content/upgrade/
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+Icon?
